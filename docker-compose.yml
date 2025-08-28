@@ -1,0 +1,12 @@
+version : "3"
+services:
+  db:
+    image: postgres:11-alpine
+    environment:
+      POSTEGRES_PASSWORD: workout
+      POSTEGRES_USER: workout
+      POSTEGRES_DB: workout
+    ports:
+      - "5432:5432"
+
+      
